@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/YKnsPaP.png)
 
-XSZ is a megacorporation which controls the southeast of the known areas of the Tyridium galaxy.
+XSZ is a megacorporation which controls the east of the known areas of the Tyridium galaxy.
 
 During the war against the Ascendancy, the Enclave was stretched thin all across the galaxy, and as a result, XSZ was permitted to govern a portion of the galaxy in order to allow the Enclave to focus their fleets over a smaller area in order to defend against the threat.
 
